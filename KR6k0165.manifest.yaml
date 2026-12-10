@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6k0165/v1
 canonical_location: https://kanripo.org/bkk/KR6k0165/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 四分律開宗記
   identifiers:
@@ -18,141 +18,278 @@ metadata:
   edition:
     short: bkk
 editions:
-- {short: 卍續, label: 卍續, source_xml_id: wit.orig}
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
 assets:
   parts:
-  - {seq: 0, filename: KR6k0165_000.yaml, hash: 'sha256:1913a2950ef1afd4d22f7727b61c7a78db0494e4aeb62f5a3de16a3b5c8085bc'}
-  - {seq: 2, filename: KR6k0165_002.yaml, hash: 'sha256:c7b134bd820656052e137c0e09fee6ae6f80512f9c4af6aee7e9e60a92cd66b0'}
-  - {seq: 3, filename: KR6k0165_003.yaml, hash: 'sha256:113bd37ce8a5eb0dde153cfd7f3391293113cbca744395747b1147c5061df011'}
-  - {seq: 4, filename: KR6k0165_004.yaml, hash: 'sha256:60fbe745d94d2a174fc92bc86ff438f05ecefc47cfc842c266b5c562d6fde503'}
-  - {seq: 5, filename: KR6k0165_005.yaml, hash: 'sha256:39f5075999027852f15ce977f19b0fbd4292bd5090e421622aceb5b7eee74e01'}
-  - {seq: 6, filename: KR6k0165_006.yaml, hash: 'sha256:4b534dc8402acde2eb747a8dd6427943e3187ed2c67b4ba56904211f81b61c74'}
-  - {seq: 7, filename: KR6k0165_007.yaml, hash: 'sha256:e1997c6860d355a2a723c4ebfe7b7c6769acfc5a277c7f34f67cfc02ed2dbb11'}
-  - {seq: 8, filename: KR6k0165_008.yaml, hash: 'sha256:16c97a7d8ceca76fae6fa64df676d06ba6e0f3e7b14d95debc549e65f835cbd2'}
-  - {seq: 9, filename: KR6k0165_009.yaml, hash: 'sha256:35032c9e62f48903d039b75c99e18655b391bf4dfb84e573ac5a3e6a46b4de59'}
-  - {seq: 10, filename: KR6k0165_010.yaml, hash: 'sha256:7707327e624f72686fac1585e41b9d39eb5ecb34de51c26a10df5abd53e26e75'}
-  - {seq: 11, filename: KR6k0165_011.yaml, hash: 'sha256:dba9d53083d80271fd6daae855d3ab9ca21182e4f8e9c7e3bc03162c123b855a'}
-  - {seq: 12, filename: KR6k0165_012.yaml, hash: 'sha256:7e29f7fe4defc6f4a8b4cfae94b0ad4af0cfd4e27c54cb8e9bd132d25e8ba7b6'}
-  - {seq: 13, filename: KR6k0165_013.yaml, hash: 'sha256:750e526516fd4e63498abedd2efb9294093b64dd072d137f0d601937fe27d507'}
-  - {seq: 14, filename: KR6k0165_014.yaml, hash: 'sha256:3ae5f5d404ca012ecc9a636f7c76bf3abed96faddb07b7be0497d1e50b381c64'}
-  - {seq: 15, filename: KR6k0165_015.yaml, hash: 'sha256:3ee020f6af7bd84725190f3877044460011879fa29b6feb63458ce4556a36470'}
-  - {seq: 16, filename: KR6k0165_016.yaml, hash: 'sha256:c8c3d61a741e0f8ef2a08b9701fb97f23c9f5097a321ae20e23eb1cfdff79582'}
-  - {seq: 17, filename: KR6k0165_017.yaml, hash: 'sha256:db3faa4e55f674268ccbda20cda068dcb7c3b5fff7f08b744c485cefadceaf68'}
-  - {seq: 18, filename: KR6k0165_018.yaml, hash: 'sha256:14991c05142edd2139a66022da827aba538ebafaeed5333939c846b4fab6cb81'}
-  - {seq: 19, filename: KR6k0165_019.yaml, hash: 'sha256:4583e49350899a45b5aa2ff8eff351896f873edb8e5847ee444b9cd012a7d3a2'}
-  - {seq: 20, filename: KR6k0165_020.yaml, hash: 'sha256:65c7370b45016d7fcfaa556e64242e2078f18f909d32d61b511eab0c39ce6ede'}
-  - {seq: 21, filename: KR6k0165_021.yaml, hash: 'sha256:301f74364c5bbbe47264117eb01e92deb6e94110ef6e0a3eb1c8655ac39c8ecc'}
+  - {seq: 0, filename: KR6k0165_000.yaml, hash: 'sha256:9e19f83a73468d6010fb4d6dd5da16779a8561c4e465d98454b1cb3335856f4e'}
+  - {seq: 2, filename: KR6k0165_002.yaml, hash: 'sha256:8d02c7959c4269ebf683bda48860ff2f6975555bb61b881403b5e83ed6d18e47'}
+  - {seq: 3, filename: KR6k0165_003.yaml, hash: 'sha256:efa1fb5e9a2922ecc415171a93d0ed9a5b12e6541af3ff5a6fbc9b8eec7509e1'}
+  - {seq: 4, filename: KR6k0165_004.yaml, hash: 'sha256:1a3931d80d36f896a55ef2725ed19861d692234e96c1df978d97b1b59d605094'}
+  - {seq: 5, filename: KR6k0165_005.yaml, hash: 'sha256:b605b29b5102f2ca805056a1627fb16d1fd553a55994c58f52f61ebfd54e2470'}
+  - {seq: 6, filename: KR6k0165_006.yaml, hash: 'sha256:4a71d403e551044792ac2b7e7dec6764439fc13b41fc5a1ea97aaeb58cc8763d'}
+  - {seq: 7, filename: KR6k0165_007.yaml, hash: 'sha256:8ae357a2eace6709f4c480cbf6f4208bf0400331a2502e3e61282123d41b1775'}
+  - {seq: 8, filename: KR6k0165_008.yaml, hash: 'sha256:fff3e7672b4b521519eb7f8f19bea57703cfaf825eb36d5e6f477fac5d98efbc'}
+  - {seq: 9, filename: KR6k0165_009.yaml, hash: 'sha256:7f5303537b6b8157037b90c1a07d83549cc441a427b0c53361e11cf661485f25'}
+  - {seq: 10, filename: KR6k0165_010.yaml, hash: 'sha256:9b70fb2d006df252a47bbc956936afd05e195109f948488db1edbf4166aa378e'}
+  - {seq: 11, filename: KR6k0165_011.yaml, hash: 'sha256:c23ebd95ac025e4dbb5f4ac033be42d9afc0cfc4d09d866d11e0a430a30dff9f'}
+  - {seq: 12, filename: KR6k0165_012.yaml, hash: 'sha256:1630b63ddecae5581824b32cba7d12e323872fe43d445aaad877371402a86696'}
+  - {seq: 13, filename: KR6k0165_013.yaml, hash: 'sha256:1f43ee7b813a2382c9ae8d8f66ca4bc0056bd9a3377db438e332d64f3ef7dee3'}
+  - {seq: 14, filename: KR6k0165_014.yaml, hash: 'sha256:f6dc14bc779051fab4f615c0fb781f1513577887ec997e7bb08a5d9807c674f0'}
+  - {seq: 15, filename: KR6k0165_015.yaml, hash: 'sha256:2d25f58c535ce656240d62e220ef5731ddf31afb6a96cb146a2d947aee7171c0'}
+  - {seq: 16, filename: KR6k0165_016.yaml, hash: 'sha256:f50506c3a81608cb128a8c91d5316bd7f889648017f5830b032abe03b49ab347'}
+  - {seq: 17, filename: KR6k0165_017.yaml, hash: 'sha256:39e5e284b50791b8ee805a174aa453500e17c85210fbd5ea16334d4096d1fcde'}
+  - {seq: 18, filename: KR6k0165_018.yaml, hash: 'sha256:f0364641b1aa99d9ad6fe07a6f01dfd0b8b5735ab79ea87eb1ca8912419f3845'}
+  - {seq: 19, filename: KR6k0165_019.yaml, hash: 'sha256:53ae5b8efd11b3c20b648b6a5c728d04bef5d197595bbadbaa571c3780954643'}
+  - {seq: 20, filename: KR6k0165_020.yaml, hash: 'sha256:9ccf8af7aa6bb2ce8c4c70f30f59efdb9a7c7e9e792b8da44cd71e294adcd848'}
+  - {seq: 21, filename: KR6k0165_021.yaml, hash: 'sha256:78fe3b539059d3a216ea6f2e9ae31c15455107931aab559ca95528689633061a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6k0165_000.markers.yaml, hash: 'sha256:4cf299d71f3dae705f9a734487d593f6d2af9faac8d04c862d58f435a23321de'}
-  - {seq: 2, role: markers, filename: assets/KR6k0165_002.markers.yaml, hash: 'sha256:29b9e680d76754c4eb8b84b66e41acfee1c7a1e7aa13548b337b77a41908a2ee'}
-  - {seq: 3, role: markers, filename: assets/KR6k0165_003.markers.yaml, hash: 'sha256:66bd700c36a27fad12bab63c4fd666a3f8513e77d1c4f871600ab65a993e7879'}
-  - {seq: 4, role: markers, filename: assets/KR6k0165_004.markers.yaml, hash: 'sha256:67fcd5f4be40fa52084c88e68ddb3b0938668eee9d1ab3707f312dd809b5ec75'}
-  - {seq: 5, role: markers, filename: assets/KR6k0165_005.markers.yaml, hash: 'sha256:4a7d0e11d34ff20a06e3d5a4119c0a348eefdbe3501f7faff8be2f4ba8713d33'}
-  - {seq: 6, role: markers, filename: assets/KR6k0165_006.markers.yaml, hash: 'sha256:e82ffd5d463b54ee4110489b237dee4019beae4b550992801db1f6fcdcf99797'}
-  - {seq: 7, role: markers, filename: assets/KR6k0165_007.markers.yaml, hash: 'sha256:c4a10bfad2605f99e05e928e83f474002eedfbb8df6c6b1631dde8bcdfd28d99'}
-  - {seq: 8, role: markers, filename: assets/KR6k0165_008.markers.yaml, hash: 'sha256:773d8631f73904e8f8baf4f1d2c241f832b005068e570e3ec5f9aee01bbee835'}
-  - {seq: 9, role: markers, filename: assets/KR6k0165_009.markers.yaml, hash: 'sha256:e9bab2c26e2813b7ef86ef8e1b0744b23c6f0d24e3f048fa417b7998d62e50f5'}
-  - {seq: 10, role: markers, filename: assets/KR6k0165_010.markers.yaml, hash: 'sha256:90683dad3505cb96d4a2f1cc35beee4a4599f1de8eceeb5621af52ae63aa846c'}
-  - {seq: 11, role: markers, filename: assets/KR6k0165_011.markers.yaml, hash: 'sha256:c6fc67a832ac5df5f09dda9ae6ea55997c3393375044b353dec2ff97e955f092'}
-  - {seq: 12, role: markers, filename: assets/KR6k0165_012.markers.yaml, hash: 'sha256:dfb26aa39bf5395a7811675b10584d4a9313928679a08feffaeab96cf3c222cb'}
-  - {seq: 13, role: markers, filename: assets/KR6k0165_013.markers.yaml, hash: 'sha256:630d1bf6480f01f7e672f34cc1efaaa8786d3627931571c0158b3c4bc0164730'}
-  - {seq: 14, role: markers, filename: assets/KR6k0165_014.markers.yaml, hash: 'sha256:119262fc0655061963e0a318007d44b9b60aecc8f72da2f9dd2eb945a5454979'}
-  - {seq: 15, role: markers, filename: assets/KR6k0165_015.markers.yaml, hash: 'sha256:96ace92d8d1bb82329837c41f81b3de9f0bb9fabca1d588e6cb36155c3278e85'}
-  - {seq: 16, role: markers, filename: assets/KR6k0165_016.markers.yaml, hash: 'sha256:b13f7ccf983cc02cd4e067470a1e536c6a721d36458f6a90fcea8ed9a8721630'}
-  - {seq: 17, role: markers, filename: assets/KR6k0165_017.markers.yaml, hash: 'sha256:9373a5fba0b283f21211c045d82498247cd64c82732cca348c1fea62189e3953'}
-  - {seq: 18, role: markers, filename: assets/KR6k0165_018.markers.yaml, hash: 'sha256:2858aeabb6c7733e9ef5b6c4f867c0e4dc0e35237c27ccf322b196cba68c99bd'}
-  - {seq: 19, role: markers, filename: assets/KR6k0165_019.markers.yaml, hash: 'sha256:2a929d045f2ae7544f82f93cdca15fb1d64adafa9d3e82cb55db640e43fc9762'}
-  - {seq: 20, role: markers, filename: assets/KR6k0165_020.markers.yaml, hash: 'sha256:782314a21ae937ca29de33f4022d8d11cedbd11617ea58a0d79a8b46690c79fc'}
-  - {seq: 21, role: markers, filename: assets/KR6k0165_021.markers.yaml, hash: 'sha256:9ddebb08731ee5d9fc71107c5d1f0785c1ca8a051202a22815627cf3c0237a89'}
+  - {seq: 0, role: markers, filename: assets/KR6k0165_000.markers.yaml, hash: 'sha256:607e5cd846d0de91b1d88866db84319433bcb404f37bfb0e7d95a2888c6e59f1'}
+  - {seq: 2, role: markers, filename: assets/KR6k0165_002.markers.yaml, hash: 'sha256:434bf2d50caee0704b12e4732e60b25b07c120e9a6c769fe6a1708912f4d91fe'}
+  - {seq: 3, role: markers, filename: assets/KR6k0165_003.markers.yaml, hash: 'sha256:6b4303fdb7f6a7257944ea50422447ee574738e5b4d6e88d8c5652b62c17cd74'}
+  - {seq: 4, role: markers, filename: assets/KR6k0165_004.markers.yaml, hash: 'sha256:ba231fcb5a2b8c35fddf2a3e4c8c2744b43901dea897b3ddffac85736f8b99d5'}
+  - {seq: 5, role: markers, filename: assets/KR6k0165_005.markers.yaml, hash: 'sha256:e36650dca2910052e44db54072c296c76af4b8ed83a064951892d4cfe83f5f5c'}
+  - {seq: 6, role: markers, filename: assets/KR6k0165_006.markers.yaml, hash: 'sha256:f70f34340410e47447426be25340f1d2d4243bd9733068cf6f5f89a1df8e26d5'}
+  - {seq: 7, role: markers, filename: assets/KR6k0165_007.markers.yaml, hash: 'sha256:e32f431849dec64c19f485d8f5e07b0ee812c219aa76655ba0161a75c19a774c'}
+  - {seq: 8, role: markers, filename: assets/KR6k0165_008.markers.yaml, hash: 'sha256:4f9b95a72e2241709c9d368e8babff44cd7f6e45fdb033b0ba8526916a881af2'}
+  - {seq: 9, role: markers, filename: assets/KR6k0165_009.markers.yaml, hash: 'sha256:b06ba4b9468e00fe787232b88336a4c846e0c1598b98ce21017faa700b490bc4'}
+  - {seq: 10, role: markers, filename: assets/KR6k0165_010.markers.yaml, hash: 'sha256:e5fa33f116be5a3205e4c1c636f2a28bb81cae4461f5c342be6dbfde3cf4d09b'}
+  - {seq: 11, role: markers, filename: assets/KR6k0165_011.markers.yaml, hash: 'sha256:1a8a87c01b6b2433eada0352f1b10bc8c2752f91b9e80844ae717b2c069070a3'}
+  - {seq: 12, role: markers, filename: assets/KR6k0165_012.markers.yaml, hash: 'sha256:1ebb69d0d56dd13f7311b23b318d81a730a54710cae0d078db8bb1dc37ccc535'}
+  - {seq: 13, role: markers, filename: assets/KR6k0165_013.markers.yaml, hash: 'sha256:e9b322926cfff7805e907b6f372d9ba3583e39e5e5b05a50aac73065b7c1b2f6'}
+  - {seq: 14, role: markers, filename: assets/KR6k0165_014.markers.yaml, hash: 'sha256:44d144ef1c2b765423a8a76db3cc8618e47a4b4c8423ab3286567b619f037926'}
+  - {seq: 15, role: markers, filename: assets/KR6k0165_015.markers.yaml, hash: 'sha256:bbf78d4156587456bae5f4230b16f0b7858c708e0b642c194e034f6eeba88af1'}
+  - {seq: 16, role: markers, filename: assets/KR6k0165_016.markers.yaml, hash: 'sha256:d193b28ffecb46cca22c10640ddbb0428b5489782d9ad95e0f70a729e8ddac4d'}
+  - {seq: 17, role: markers, filename: assets/KR6k0165_017.markers.yaml, hash: 'sha256:d4d24ce43b6224cd04f297917c2967bdfd79a7e0d1a7ebe39970f77c27dad0dc'}
+  - {seq: 18, role: markers, filename: assets/KR6k0165_018.markers.yaml, hash: 'sha256:ca7ece147c8300dc2f8905d90e33eae889a6bb22ccc5c72f45cc38c5cc2d3571'}
+  - {seq: 19, role: markers, filename: assets/KR6k0165_019.markers.yaml, hash: 'sha256:870cd15af0babe2422c4892dc92fb6015fcde97d504b7da83c0551c9862ba3f8'}
+  - {seq: 20, role: markers, filename: assets/KR6k0165_020.markers.yaml, hash: 'sha256:3d038e1f8b5713d711930314aafa46756095a8283a8c5606748786834011a30e'}
+  - {seq: 21, role: markers, filename: assets/KR6k0165_021.markers.yaml, hash: 'sha256:b25f7279e8430edd7eaedfbb2b2d6405abd07ef235373bb3779afa9392646d24'}
 table_of_contents:
-- ref: {seq: 0, marker_id: KR6k0165_X_000-mulu-1, span: [front, 0, 0]}
+- ref:
+    seq: 0
+    marker_id: KR6k0165_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
   label: 目次
   type: mulu
   level: 1
-- ref: {seq: 0, marker_id: KR6k0165_X_000-mulu-2, span: [front, 368, 368]}
+- ref:
+    seq: 0
+    marker_id: KR6k0165_X_000-mulu-2
+    span:
+    - front
+    - 368
+    - 368
   label: 四分律開宗記
   type: mulu
   level: 1
-- ref: {seq: 2, marker_id: KR6k0165_X_1a-juan-start, span: [body, 0, 18579]}
+- ref:
+    seq: 2
+    marker_id: KR6k0165_X_1a-juan-start
+    span:
+    - body
+    - 0
+    - 18579
   label: '四分律開宗記卷第一
 
     從初發題至釋序分文竟，合有三萬七千二百言'
   type: juan
   level: 1
-- ref: {seq: 3, marker_id: KR6k0165_X_1b-juan-start, span: [body, 0, 18661]}
+- ref:
+    seq: 3
+    marker_id: KR6k0165_X_1b-juan-start
+    span:
+    - body
+    - 0
+    - 18661
   label: 四分律開宗記卷第一末
   type: juan
   level: 1
-- ref: {seq: 4, marker_id: KR6k0165_X_2a-juan-start, span: [body, 0, 17578]}
+- ref:
+    seq: 4
+    marker_id: KR6k0165_X_2a-juan-start
+    span:
+    - body
+    - 0
+    - 17578
   label: 四分律開宗記卷第二從正宗首至釋初犯竟，合有三萬七千二百言
   type: juan
   level: 1
-- ref: {seq: 5, marker_id: KR6k0165_X_2b-juan-start, span: [body, 0, 19786]}
+- ref:
+    seq: 5
+    marker_id: KR6k0165_X_2b-juan-start
+    span:
+    - body
+    - 0
+    - 19786
   label: 四分律開宗記卷第二末
   type: juan
   level: 1
-- ref: {seq: 6, marker_id: KR6k0165_X_3a-juan-start, span: [body, 0, 19366]}
+- ref:
+    seq: 6
+    marker_id: KR6k0165_X_3a-juan-start
+    span:
+    - body
+    - 0
+    - 19366
   label: 四分律開宗記卷第三從十三初至三十竟，合有三萬六千八百言
   type: juan
   level: 1
-- ref: {seq: 7, marker_id: KR6k0165_X_3b-juan-start, span: [body, 0, 18000]}
+- ref:
+    seq: 7
+    marker_id: KR6k0165_X_3b-juan-start
+    span:
+    - body
+    - 0
+    - 18000
   label: 四分律開宗記卷第三末
   type: juan
   level: 1
-- ref: {seq: 8, marker_id: KR6k0165_X_4a-juan-start, span: [body, 0, 17178]}
+- ref:
+    seq: 8
+    marker_id: KR6k0165_X_4a-juan-start
+    span:
+    - body
+    - 0
+    - 17178
   label: 四分律開宗記卷第四從九十初至七滅竟，合有三萬七千二百言
   type: juan
   level: 1
-- ref: {seq: 9, marker_id: KR6k0165_X_4b-juan-start, span: [body, 0, 19874]}
+- ref:
+    seq: 9
+    marker_id: KR6k0165_X_4b-juan-start
+    span:
+    - body
+    - 0
+    - 19874
   label: 四分律開宗記卷第四末
   type: juan
   level: 1
-- ref: {seq: 10, marker_id: KR6k0165_X_5a-juan-start, span: [body, 0, 19426]}
+- ref:
+    seq: 10
+    marker_id: KR6k0165_X_5a-juan-start
+    span:
+    - body
+    - 0
+    - 19426
   label: 四分律開宗記卷第五從尼律初至尼律竟，合有三萬七千二百言
   type: juan
   level: 1
-- ref: {seq: 11, marker_id: KR6k0165_X_5b-juan-start, span: [body, 0, 18159]}
+- ref:
+    seq: 11
+    marker_id: KR6k0165_X_5b-juan-start
+    span:
+    - body
+    - 0
+    - 18159
   label: 四分律開宗記卷第五末
   type: juan
   level: 1
-- ref: {seq: 12, marker_id: KR6k0165_X_6a-juan-start, span: [body, 0, 16118]}
+- ref:
+    seq: 12
+    marker_id: KR6k0165_X_6a-juan-start
+    span:
+    - body
+    - 0
+    - 16118
   label: 四分律開宗記卷第六從犍度初至釋三歸文竟，合有三萬七千二百言
   type: juan
   level: 1
-- ref: {seq: 13, marker_id: KR6k0165_X_6b-juan-start, span: [body, 0, 21444]}
+- ref:
+    seq: 13
+    marker_id: KR6k0165_X_6b-juan-start
+    span:
+    - body
+    - 0
+    - 21444
   label: 四分律開宗記卷第六末
   type: juan
   level: 1
-- ref: {seq: 14, marker_id: KR6k0165_X_7a-juan-start, span: [body, 0, 19899]}
+- ref:
+    seq: 14
+    marker_id: KR6k0165_X_7a-juan-start
+    span:
+    - body
+    - 0
+    - 19899
   label: 四分律開宗記卷第七從羯磨受戒至安居揵度竟，合有三萬七千二百言
   type: juan
   level: 1
-- ref: {seq: 15, marker_id: KR6k0165_X_7b-juan-start, span: [body, 0, 17614]}
+- ref:
+    seq: 15
+    marker_id: KR6k0165_X_7b-juan-start
+    span:
+    - body
+    - 0
+    - 17614
   label: 四分律開宗記卷第七末
   type: juan
   level: 1
-- ref: {seq: 16, marker_id: KR6k0165_X_8a-juan-start, span: [body, 0, 18001]}
+- ref:
+    seq: 16
+    marker_id: KR6k0165_X_8a-juan-start
+    span:
+    - body
+    - 0
+    - 18001
   label: 四分律開宗記卷第八從自恣萬度至瞻波竟，合有三犍，七千二百言
   type: juan
   level: 1
-- ref: {seq: 17, marker_id: KR6k0165_X_8b-juan-start, span: [body, 0, 19860]}
+- ref:
+    seq: 17
+    marker_id: KR6k0165_X_8b-juan-start
+    span:
+    - body
+    - 0
+    - 19860
   label: 四分律開宗記卷第八末
   type: juan
   level: 1
-- ref: {seq: 18, marker_id: KR6k0165_X_9a-juan-start, span: [body, 0, 18751]}
+- ref:
+    seq: 18
+    marker_id: KR6k0165_X_9a-juan-start
+    span:
+    - body
+    - 0
+    - 18751
   label: 四分律開宗記卷第九從呵責揵度至滅諍了，合有三萬七千二百言
   type: juan
   level: 1
-- ref: {seq: 19, marker_id: KR6k0165_X_9b-juan-start, span: [body, 0, 18865]}
+- ref:
+    seq: 19
+    marker_id: KR6k0165_X_9b-juan-start
+    span:
+    - body
+    - 0
+    - 18865
   label: 四分律開宗記卷第九末
   type: juan
   level: 1
-- ref: {seq: 20, marker_id: KR6k0165_X_10a-juan-start, span: [body, 0, 17619]}
+- ref:
+    seq: 20
+    marker_id: KR6k0165_X_10a-juan-start
+    span:
+    - body
+    - 0
+    - 17619
   label: 四分律開宗記卷第十從尼犍度至律藏竟，合有三萬七千二百言
   type: juan
   level: 1
-- ref: {seq: 21, marker_id: KR6k0165_X_10b-juan-start, span: [body, 0, 19816]}
+- ref:
+    seq: 21
+    marker_id: KR6k0165_X_10b-juan-start
+    span:
+    - body
+    - 0
+    - 19816
   label: 四分律開宗記卷第十末
   type: juan
   level: 1
-hash: sha256:675cfacceb64dd6b62da0a2834af4ced94c7f81fe168bb33807223992cc3a426
+hash: sha256:9d4444a769d0316b6fe60e7aae136deee775321810197525e7b4641db9e06882
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:7d600940f94de503e3132521405fc8529094b42713edc85acf5913f3e12be769
